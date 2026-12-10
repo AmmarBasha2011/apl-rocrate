@@ -3,7 +3,7 @@
  "package": "rocrate",
  "version": "1.0.0",
  "title": "مكتبة rocrate للغة APL",
- "description": "مكتبة rocrate للغة APL. كلمات عربية للغة APL تلف حزمة rocrate.",
+ "description": "توليد بيانات وصفية للبحث بأسماء عربية: الكائنات وسير العمل.",
  "entry": "rocrate_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
